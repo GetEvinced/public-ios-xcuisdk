@@ -1,5 +1,11 @@
 # XCUI SDK Changelog
 
+## [1.36.2] - 2026-11-30
+
+- Improvement: When `reportStored(assert:)` or `stopAnalyze(assert:)` fails, the XCTest message lists each issue (severity, rule, a short description, and the element) and states the issue count and the screen count. It used to report only the number of failing screens. Up to 20 issues are listed, and each description is cut at 100 characters. Needs Review issues follow `needsReviewConfig`. Pass and fail behavior is unchanged.
+- Fix: Color Contrast keeps text at the long ends of a wide or tall element in the sample. It no longer reports a false positive when that text was trimmed away.
+- Fix: Icon Contrast reports a compact low-contrast glyph. A mark that meets the 3:1 ratio is not reported.
+
 ## [1.36.1] - 2026-11-05
 
 - Fix: Interactable Role no longer flags links that announce a link role description, and reports fewer false positives on inline links.

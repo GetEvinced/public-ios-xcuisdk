@@ -14,7 +14,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "EvincedXCUISDK",
-            url: "https://storage.googleapis.com/evinced-xcui-sdk/EvincedXCUISDK-1.36.1.zip",
-            checksum: "4695c7a914930459bdbd9cb1df49fbba5c1e26c900909fc0ead9566cc6cf7594")
+            url: "https://storage.googleapis.com/evinced-xcui-sdk/EvincedXCUISDK-1.36.2.zip",
+            checksum: "99892a699ffebdf77b16664dc04220c529846100318c350dc2a8bcc9cd95ea2e")
     ]
 )
